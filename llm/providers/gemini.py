@@ -21,7 +21,7 @@ class GeminiProvider(Provider):
     def __init__(self, model: str | None = None):
         # Default model from env so a future model bump is config-only.
         self.model = model or os.getenv(
-            "LLM_PRIMARY_MODEL", "gemini-3.1-flash-lite-preview"
+            "LLM_PRIMARY_MODEL", "gemini-3.5-flash-lite"
         )
         self.api_key = os.getenv("GOOGLE_AI_STUDIO_API_KEY")
         if not self.api_key:
@@ -38,8 +38,9 @@ class GeminiProvider(Provider):
                 {"text": request.system_prompt + "\n\nYou will now receive the JSON data."},
                 {"text": request.user_prompt},
             ]}],
+            # No sampling parameters: Gemini 3.5 Flash-Lite ignores temperature,
+            # top_p and top_k, and Google says later models will reject them.
             "generationConfig": {
-                "temperature": request.temperature,
                 "maxOutputTokens": request.max_tokens,
             },
         }

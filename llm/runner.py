@@ -9,7 +9,7 @@ Task 2.4 Analysis section in the maintainer's private project notes.
 
 Environment variables consumed (all optional; defaults match production):
     LLM_PRIMARY              "gemini" (only supported value today)
-    LLM_PRIMARY_MODEL        "gemini-3.1-flash-lite-preview"
+    LLM_PRIMARY_MODEL        "gemini-3.5-flash-lite"
     LLM_SECONDARY            "openai" (or "anthropic", or "" to disable)
     LLM_SECONDARY_MODEL      "gpt-4o-mini" (or per-provider default)
     GOOGLE_AI_STUDIO_API_KEY (required for Gemini)

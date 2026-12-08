@@ -29,7 +29,7 @@ City of Long Beach Open Data API  (Opendatasoft / Huwise v2.1)
                                          data/archive/YYYY/MM/summary_json_*.json
             │
             ▼
-  LLM_inference.py  (Google Gemini 3.1 Flash-Lite Preview)
+  LLM_inference.py  (Google Gemini 3.5 Flash-Lite)
             │   reads summary JSON, writes 5 timeframe text files:
             ▼
   data/current_{4_hour|24_hour|7_day|30_day|90_day}_text_status.txt

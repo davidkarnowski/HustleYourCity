@@ -283,16 +283,16 @@
         "avg_response_hours": 61.79158762729891
       },
       "Dumped Items": {
-        "total": 6888,
+        "total": 6887,
         "status_counts": {
-          "Closed": 3787,
+          "Closed": 3786,
           "In Progress": 1970,
           "Closed Referred": 106,
           "Duplicate": 635,
           "New": 376,
           "Cancelled": 14
         },
-        "avg_response_hours": 429.6509332963626
+        "avg_response_hours": 429.43890296979
       },
       "Tree Maintenance": {
         "total": 1045,
@@ -317,15 +317,15 @@
         "avg_response_hours": 150.168307057057
       },
       "Light": {
-        "total": 707,
+        "total": 706,
         "status_counts": {
           "In Progress": 298,
-          "Closed": 355,
+          "Closed": 354,
           "New": 37,
           "Closed Referred": 12,
           "Duplicate": 5
         },
-        "avg_response_hours": 48.49593854072056
+        "avg_response_hours": 48.412040831815425
       },
       "Animal Services": {
         "total": 223,
@@ -336,12 +336,12 @@
         "avg_response_hours": 10.112550505050507
       },
       "Street Repair": {
-        "total": 556,
+        "total": 555,
         "status_counts": {
           "New": 338,
           "Duplicate": 47,
           "Closed": 97,
-          "In Progress": 70,
+          "In Progress": 69,
           "Closed Referred": 4
         },
         "avg_response_hours": 228.39333058305837
@@ -740,9 +740,9 @@
         "avg_response_hours": 40.09742584398555
       },
       "Dumped Items": {
-        "total": 2101,
+        "total": 2100,
         "status_counts": {
-          "In Progress": 754,
+          "In Progress": 753,
           "Closed": 707,
           "Duplicate": 264,
           "New": 352,
@@ -751,9 +751,9 @@
         "avg_response_hours": 142.33163702690368
       },
       "Street Repair": {
-        "total": 271,
+        "total": 270,
         "status_counts": {
-          "New": 205,
+          "New": 204,
           "Duplicate": 35,
           "In Progress": 24,
           "Closed": 7
@@ -1249,41 +1249,12 @@
     }
   },
   "Last 4 Hours": {
-    "types": {
-      "Dumped Items": {
-        "total": 1,
-        "status_counts": {
-          "New": 1
-        },
-        "avg_response_hours": null
-      },
-      "Street Repair": {
-        "total": 1,
-        "status_counts": {
-          "New": 1
-        },
-        "avg_response_hours": null
-      },
-      "Dead Animal Pickup": {
-        "total": 1,
-        "status_counts": {
-          "New": 1
-        },
-        "avg_response_hours": null
-      },
-      "Light": {
-        "total": 1,
-        "status_counts": {
-          "New": 1
-        },
-        "avg_response_hours": null
-      }
-    }
+    "types": {}
   },
   "source_update_times": {
     "data_processed_at": "2026-12-10T07:00:22Z",
-    "metadata_processed_at": "2026-12-10T07:00:22Z",
+    "metadata_processed_at": "2026-12-10T11:00:20Z",
     "modified_at": "2026-12-10T07:00:22Z"
   },
-  "downloaded_at": "2026-12-10T08:15:00Z"
+  "downloaded_at": "2026-12-10T11:13:00Z"
 }

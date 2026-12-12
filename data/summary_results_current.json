@@ -12,11 +12,11 @@
         "avg_response_hours": 3032.3073695977027
       },
       "Graffiti": {
-        "total": 85987,
+        "total": 85989,
         "status_counts": {
           "Closed": 80461,
           "Closed Referred": 2678,
-          "In Progress": 1846,
+          "In Progress": 1848,
           "Duplicate": 716,
           "New": 232,
           "Cancelled": 54
@@ -24,14 +24,14 @@
         "avg_response_hours": 354.8688675262508
       },
       "Dumped Items": {
-        "total": 142629,
+        "total": 142633,
         "status_counts": {
           "Closed Referred": 2442,
           "Closed": 133964,
           "In Progress": 2603,
-          "New": 386,
+          "New": 388,
           "Cancelled": 2461,
-          "Duplicate": 773
+          "Duplicate": 775
         },
         "avg_response_hours": 302.0143357813208
       },
@@ -273,24 +273,24 @@
   "Last 90 Days": {
     "types": {
       "Graffiti": {
-        "total": 2455,
+        "total": 2457,
         "status_counts": {
           "Closed": 1962,
           "Closed Referred": 203,
-          "In Progress": 165,
+          "In Progress": 167,
           "Duplicate": 49,
           "New": 76
         },
         "avg_response_hours": 61.763753015139784
       },
       "Dumped Items": {
-        "total": 6820,
+        "total": 6824,
         "status_counts": {
           "Closed": 3734,
           "In Progress": 2040,
           "Closed Referred": 102,
-          "Duplicate": 649,
-          "New": 284,
+          "Duplicate": 651,
+          "New": 286,
           "Cancelled": 11
         },
         "avg_response_hours": 411.51587109724784
@@ -505,24 +505,24 @@
   "Last 60 Days": {
     "types": {
       "Graffiti": {
-        "total": 1629,
+        "total": 1631,
         "status_counts": {
           "Closed": 1273,
           "Closed Referred": 118,
-          "In Progress": 117,
+          "In Progress": 119,
           "Duplicate": 45,
           "New": 76
         },
         "avg_response_hours": 61.677208443166435
       },
       "Dumped Items": {
-        "total": 4463,
+        "total": 4467,
         "status_counts": {
           "Closed": 2136,
           "In Progress": 1483,
           "Closed Referred": 57,
-          "Duplicate": 505,
-          "New": 282
+          "Duplicate": 507,
+          "New": 284
         },
         "avg_response_hours": 259.83994692709103
       },
@@ -726,13 +726,13 @@
   "Last 30 Days": {
     "types": {
       "Graffiti": {
-        "total": 790,
+        "total": 792,
         "status_counts": {
           "Duplicate": 29,
           "Closed": 591,
           "New": 55,
           "Closed Referred": 41,
-          "In Progress": 74
+          "In Progress": 76
         },
         "avg_response_hours": 38.196950597749606
       },
@@ -780,16 +780,6 @@
         },
         "avg_response_hours": 6.355458523592083
       },
-      "Light": {
-        "total": 292,
-        "status_counts": {
-          "Closed": 156,
-          "In Progress": 108,
-          "New": 23,
-          "Closed Referred": 5
-        },
-        "avg_response_hours": 40.13967218771567
-      },
       "Tree Maintenance": {
         "total": 337,
         "status_counts": {
@@ -817,6 +807,16 @@
         },
         "avg_response_hours": 12.422304381846631
       },
+      "Light": {
+        "total": 287,
+        "status_counts": {
+          "In Progress": 106,
+          "New": 23,
+          "Closed": 153,
+          "Closed Referred": 5
+        },
+        "avg_response_hours": 40.725545007032345
+      },
       "Report Food Truck Vending Concerns": {
         "total": 31,
         "status_counts": {
@@ -827,9 +827,9 @@
         "avg_response_hours": 3.730277777777778
       },
       "Trash & Debris": {
-        "total": 51,
+        "total": 50,
         "status_counts": {
-          "New": 31,
+          "New": 30,
           "Duplicate": 1,
           "Closed": 10,
           "In Progress": 8,
@@ -838,12 +838,12 @@
         "avg_response_hours": 61.62007575757577
       },
       "Dumped Items": {
-        "total": 2029,
+        "total": 2033,
         "status_counts": {
           "Closed": 698,
-          "New": 254,
+          "New": 256,
           "In Progress": 786,
-          "Duplicate": 268,
+          "Duplicate": 270,
           "Closed Referred": 23
         },
         "avg_response_hours": 140.04862266913221
@@ -978,9 +978,9 @@
         "avg_response_hours": null
       },
       "Graffiti": {
-        "total": 168,
+        "total": 170,
         "status_counts": {
-          "In Progress": 34,
+          "In Progress": 36,
           "Closed": 107,
           "Duplicate": 7,
           "New": 19,
@@ -1049,15 +1049,15 @@
         "avg_response_hours": 0.16694444444444445
       },
       "Dumped Items": {
-        "total": 482,
+        "total": 485,
         "status_counts": {
-          "New": 236,
+          "New": 238,
           "In Progress": 114,
-          "Duplicate": 66,
-          "Closed": 64,
+          "Duplicate": 68,
+          "Closed": 63,
           "Closed Referred": 2
         },
-        "avg_response_hours": 95.3221380471381
+        "avg_response_hours": 94.84020512820517
       },
       "Running Water": {
         "total": 4,
@@ -1102,10 +1102,10 @@
   "Last 1 Days": {
     "types": {
       "Dumped Items": {
-        "total": 62,
+        "total": 66,
         "status_counts": {
-          "New": 54,
-          "Duplicate": 8
+          "New": 56,
+          "Duplicate": 10
         },
         "avg_response_hours": null
       },
@@ -1124,9 +1124,9 @@
         "avg_response_hours": null
       },
       "Graffiti": {
-        "total": 18,
+        "total": 20,
         "status_counts": {
-          "In Progress": 12,
+          "In Progress": 14,
           "Closed": 4,
           "New": 2
         },
@@ -1207,9 +1207,17 @@
   },
   "Last 4 Hours": {
     "types": {
-      "Report Business Licenses/Permit Concerns": {
-        "total": 1,
+      "Graffiti": {
+        "total": 2,
         "status_counts": {
+          "In Progress": 2
+        },
+        "avg_response_hours": null
+      },
+      "Dumped Items": {
+        "total": 3,
+        "status_counts": {
+          "New": 2,
           "Duplicate": 1
         },
         "avg_response_hours": null
@@ -1217,9 +1225,9 @@
     }
   },
   "source_update_times": {
-    "data_processed_at": "2026-12-12T07:00:19Z",
-    "metadata_processed_at": "2026-12-12T07:00:19Z",
-    "modified_at": "2026-12-12T07:00:19Z"
+    "data_processed_at": "2026-12-12T11:00:23Z",
+    "metadata_processed_at": "2026-12-12T11:00:23Z",
+    "modified_at": "2026-12-12T11:00:23Z"
   },
-  "downloaded_at": "2026-12-12T10:05:00Z"
+  "downloaded_at": "2026-12-12T12:16:00Z"
 }

@@ -1,97 +1,163 @@
 {
   "All-Time": {
     "types": {
-      "Animal Services": {
-        "total": 4399,
+      "Trash & Debris": {
+        "total": 2945,
         "status_counts": {
-          "Closed": 4191,
-          "Cancelled": 192,
-          "Closed Referred": 12,
-          "New": 4
+          "Closed": 2566,
+          "In Progress": 53,
+          "Closed Referred": 135,
+          "Cancelled": 97,
+          "Duplicate": 9,
+          "New": 85
         },
-        "avg_response_hours": 3026.1116367715767
+        "avg_response_hours": 1236.056294376933
       },
-      "Graffiti": {
-        "total": 86084,
+      "Park Maintenance": {
+        "total": 4717,
         "status_counts": {
-          "Closed": 80506,
-          "Closed Referred": 2678,
-          "In Progress": 1882,
-          "Duplicate": 722,
-          "New": 242,
-          "Cancelled": 54
+          "Closed": 4265,
+          "Closed Referred": 172,
+          "Duplicate": 22,
+          "In Progress": 207,
+          "Cancelled": 8,
+          "New": 43
         },
-        "avg_response_hours": 354.69604619685254
+        "avg_response_hours": 772.9674370078718
       },
-      "Dumped Items": {
-        "total": 142809,
+      "Running Water": {
+        "total": 1217,
         "status_counts": {
-          "Closed Referred": 2442,
-          "Closed": 134131,
-          "In Progress": 2476,
-          "New": 541,
-          "Cancelled": 2461,
-          "Duplicate": 758
+          "Closed": 526,
+          "Closed Referred": 486,
+          "In Progress": 168,
+          "Duplicate": 9,
+          "New": 28
         },
-        "avg_response_hours": 302.9953980341358
+        "avg_response_hours": 1382.0829106280205
       },
       "E-Scooter": {
         "total": 49593,
         "status_counts": {
           "Closed Referred": 49581,
-          "Closed": 5,
           "New": 3,
+          "Closed": 5,
           "Duplicate": 4
         },
         "avg_response_hours": null
       },
-      "Street Repair": {
-        "total": 17405,
+      "Tree Maintenance": {
+        "total": 17306,
         "status_counts": {
-          "Closed": 13931,
-          "In Progress": 2166,
-          "Closed Referred": 391,
-          "Duplicate": 547,
-          "Cancelled": 3,
-          "New": 367
+          "Closed": 12523,
+          "In Progress": 3702,
+          "Closed Referred": 318,
+          "Duplicate": 370,
+          "Cancelled": 14,
+          "New": 379
         },
-        "avg_response_hours": 4317.055557591616
-      },
-      "Light": {
-        "total": 9775,
-        "status_counts": {
-          "Closed": 7354,
-          "In Progress": 1901,
-          "Closed Referred": 442,
-          "Duplicate": 16,
-          "New": 60,
-          "Cancelled": 2
-        },
-        "avg_response_hours": 883.4175475905517
+        "avg_response_hours": 3450.0276768010763
       },
       "Vegetation": {
         "total": 3682,
         "status_counts": {
           "Closed": 2182,
-          "In Progress": 585,
           "Closed Referred": 805,
+          "In Progress": 585,
           "Duplicate": 27,
           "New": 80,
           "Cancelled": 3
         },
-        "avg_response_hours": 2472.8267400594546
+        "avg_response_hours": 2472.8267400594596
       },
-      "Trash & Debris": {
-        "total": 2945,
+      "Graffiti": {
+        "total": 86086,
         "status_counts": {
-          "Closed": 2566,
-          "Cancelled": 97,
-          "Closed Referred": 135,
-          "In Progress": 53,
-          "Duplicate": 9,
-          "New": 85
+          "Closed": 80506,
+          "Closed Referred": 2678,
+          "In Progress": 1884,
+          "Duplicate": 722,
+          "New": 242,
+          "Cancelled": 54
         },
-        "avg_response_hours": 1236.056294376934
+        "avg_response_hours": 354.6960461968521
+      },
+      "Dumped Items": {
+        "total": 142810,
+        "status_counts": {
+          "Closed": 134131,
+          "In Progress": 2476,
+          "Cancelled": 2461,
+          "Closed Referred": 2442,
+          "New": 542,
+          "Duplicate": 758
+        },
+        "avg_response_hours": 302.9953980341309
+      },
+      "Street Repair": {
+        "total": 17406,
+        "status_counts": {
+          "In Progress": 2166,
+          "Closed": 13931,
+          "Closed Referred": 391,
+          "Duplicate": 547,
+          "Cancelled": 3,
+          "New": 368
+        },
+        "avg_response_hours": 4317.055557591615
+      },
+      "Shoes on a Utility Wire": {
+        "total": 935,
+        "status_counts": {
+          "Closed Referred": 642,
+          "Closed": 276,
+          "In Progress": 14,
+          "Duplicate": 1,
+          "New": 2
+        },
+        "avg_response_hours": 58.80884501331402
+      },
+      "Animal Services": {
+        "total": 4400,
+        "status_counts": {
+          "Closed": 4191,
+          "Cancelled": 192,
+          "Closed Referred": 12,
+          "New": 5
+        },
+        "avg_response_hours": 3026.1116367715804
+      },
+      "Report Business Licenses/Permit Concerns": {
+        "total": 386,
+        "status_counts": {
+          "Closed": 377,
+          "Closed Referred": 4,
+          "New": 3,
+          "Cancelled": 1,
+          "Duplicate": 1
+        },
+        "avg_response_hours": 193.7843884525887
+      },
+      "Dead Animal Pickup": {
+        "total": 7073,
+        "status_counts": {
+          "Closed": 6982,
+          "Cancelled": 83,
+          "Closed Referred": 6,
+          "New": 2
+        },
+        "avg_response_hours": 3177.352941553133
+      },
+      "Traffic Signal": {
+        "total": 2483,
+        "status_counts": {
+          "In Progress": 307,
+          "Closed": 2098,
+          "Closed Referred": 75,
+          "Duplicate": 1,
+          "New": 2
+        },
+        "avg_response_hours": 2189.4854783453507
       },
       "Sidewalk Repair": {
         "total": 7542,
@@ -103,18 +169,65 @@
           "New": 201,
           "Cancelled": 4
         },
-        "avg_response_hours": 4308.958444359367
+        "avg_response_hours": 4308.95844435936
       },
-      "Shoes on a Utility Wire": {
-        "total": 935,
+      "Light": {
+        "total": 9781,
         "status_counts": {
-          "Closed Referred": 642,
-          "Closed": 276,
-          "In Progress": 14,
-          "Duplicate": 1,
-          "New": 2
+          "Closed": 7354,
+          "In Progress": 1901,
+          "Closed Referred": 442,
+          "Duplicate": 16,
+          "New": 66,
+          "Cancelled": 2
         },
-        "avg_response_hours": 58.80884501331395
+        "avg_response_hours": 883.4175475905515
+      },
+      "Report Food Truck Vending Concerns": {
+        "total": 311,
+        "status_counts": {
+          "Closed": 15,
+          "Duplicate": 147,
+          "New": 125,
+          "In Progress": 23,
+          "Closed Referred": 1
+        },
+        "avg_response_hours": 127.43145833333332
+      },
+      "Abandoned Shopping Cart": {
+        "total": 3852,
+        "status_counts": {
+          "Closed": 3602,
+          "Closed Referred": 214,
+          "Cancelled": 29,
+          "New": 6,
+          "Duplicate": 1
+        },
+        "avg_response_hours": 44.388828059528905
+      },
+      "Community Center": {
+        "total": 265,
+        "status_counts": {
+          "Closed Referred": 51,
+          "Closed": 195,
+          "Cancelled": 2,
+          "In Progress": 3,
+          "New": 13,
+          "Duplicate": 1
+        },
+        "avg_response_hours": 614.8966285842291
+      },
+      "Marina Repair": {
+        "total": 222,
+        "status_counts": {
+          "Closed": 169,
+          "In Progress": 26,
+          "Closed Referred": 7,
+          "New": 13,
+          "Cancelled": 2,
+          "Duplicate": 5
+        },
+        "avg_response_hours": 1783.2726779026216
       },
       "Report Illegal Firework": {
         "total": 3215,
@@ -124,108 +237,7 @@
           "Duplicate": 6,
           "New": 22
         },
-        "avg_response_hours": 334.0433718952029
-      },
-      "Abandoned Shopping Cart": {
-        "total": 3852,
-        "status_counts": {
-          "Closed": 3602,
-          "Closed Referred": 214,
-          "New": 6,
-          "Cancelled": 29,
-          "Duplicate": 1
-        },
-        "avg_response_hours": 44.38882805952899
-      },
-      "Dead Animal Pickup": {
-        "total": 7073,
-        "status_counts": {
-          "Closed": 6982,
-          "Cancelled": 83,
-          "Closed Referred": 6,
-          "New": 2
-        },
-        "avg_response_hours": 3177.3529415531334
-      },
-      "Tree Maintenance": {
-        "total": 17306,
-        "status_counts": {
-          "Closed": 12523,
-          "Closed Referred": 318,
-          "In Progress": 3702,
-          "Duplicate": 370,
-          "Cancelled": 14,
-          "New": 379
-        },
-        "avg_response_hours": 3450.0276768010713
-      },
-      "Traffic Signal": {
-        "total": 2482,
-        "status_counts": {
-          "Closed": 2098,
-          "In Progress": 307,
-          "Closed Referred": 75,
-          "Duplicate": 1,
-          "New": 1
-        },
-        "avg_response_hours": 2189.485478345346
-      },
-      "Report Business Licenses/Permit Concerns": {
-        "total": 386,
-        "status_counts": {
-          "Closed": 377,
-          "Closed Referred": 4,
-          "New": 3,
-          "Cancelled": 1,
-          "Duplicate": 1
-        },
-        "avg_response_hours": 193.78438845258867
-      },
-      "Park Maintenance": {
-        "total": 4717,
-        "status_counts": {
-          "Closed": 4265,
-          "In Progress": 207,
-          "Closed Referred": 172,
-          "Duplicate": 22,
-          "New": 43,
-          "Cancelled": 8
-        },
-        "avg_response_hours": 772.967437007871
-      },
-      "Community Center": {
-        "total": 265,
-        "status_counts": {
-          "Closed Referred": 51,
-          "Closed": 195,
-          "New": 13,
-          "Cancelled": 2,
-          "In Progress": 3,
-          "Duplicate": 1
-        },
-        "avg_response_hours": 614.8966285842291
-      },
-      "Damaged Drinking Fountain": {
-        "total": 72,
-        "status_counts": {
-          "Closed": 62,
-          "Closed Referred": 7,
-          "New": 1,
-          "Cancelled": 1,
-          "In Progress": 1
-        },
-        "avg_response_hours": 1133.8995912698413
-      },
-      "Running Water": {
-        "total": 1217,
-        "status_counts": {
-          "Closed Referred": 486,
-          "Closed": 526,
-          "In Progress": 168,
-          "Duplicate": 9,
-          "New": 28
-        },
-        "avg_response_hours": 1382.0829106280205
+        "avg_response_hours": 334.0433718952028
       },
       "Restroom Maintenance": {
         "total": 497,
@@ -236,127 +248,200 @@
           "New": 7,
           "Cancelled": 2
         },
-        "avg_response_hours": 563.0364418549902
+        "avg_response_hours": 563.03644185499
       },
-      "Marina Repair": {
-        "total": 222,
+      "Damaged Drinking Fountain": {
+        "total": 72,
         "status_counts": {
-          "Closed": 169,
-          "In Progress": 26,
-          "New": 13,
+          "Closed": 62,
           "Closed Referred": 7,
-          "Cancelled": 2,
-          "Duplicate": 5
+          "New": 1,
+          "Cancelled": 1,
+          "In Progress": 1
         },
-        "avg_response_hours": 1783.2726779026216
+        "avg_response_hours": 1133.8995912698415
       },
       "News Rack": {
         "total": 266,
         "status_counts": {
-          "Duplicate": 43,
-          "New": 223
+          "New": 223,
+          "Duplicate": 43
         },
         "avg_response_hours": null
-      },
-      "Report Food Truck Vending Concerns": {
-        "total": 311,
-        "status_counts": {
-          "Closed": 15,
-          "New": 125,
-          "Duplicate": 147,
-          "In Progress": 23,
-          "Closed Referred": 1
-        },
-        "avg_response_hours": 127.43145833333332
       }
     }
   },
   "Last 90 Days": {
     "types": {
-      "Graffiti": {
-        "total": 2472,
-        "status_counts": {
-          "Closed": 1940,
-          "Closed Referred": 193,
-          "In Progress": 198,
-          "Duplicate": 55,
-          "New": 86
-        },
-        "avg_response_hours": 59.502588164817325
-      },
-      "Dumped Items": {
-        "total": 6774,
-        "status_counts": {
-          "Closed": 3716,
-          "In Progress": 1887,
-          "Closed Referred": 99,
-          "Duplicate": 626,
-          "New": 439,
-          "Cancelled": 7
-        },
-        "avg_response_hours": 415.8367346938782
-      },
       "Tree Maintenance": {
         "total": 1026,
         "status_counts": {
+          "New": 378,
+          "Closed": 334,
           "In Progress": 208,
           "Duplicate": 105,
-          "Closed": 334,
-          "New": 378,
           "Closed Referred": 1
         },
         "avg_response_hours": 294.2919809286897
       },
+      "Dead Animal Pickup": {
+        "total": 490,
+        "status_counts": {
+          "Closed": 486,
+          "Closed Referred": 1,
+          "Cancelled": 1,
+          "New": 2
+        },
+        "avg_response_hours": 6.166330259562849
+      },
+      "E-Scooter": {
+        "total": 2959,
+        "status_counts": {
+          "Closed Referred": 2959
+        },
+        "avg_response_hours": null
+      },
+      "Running Water": {
+        "total": 56,
+        "status_counts": {
+          "Closed": 13,
+          "Closed Referred": 8,
+          "In Progress": 4,
+          "New": 28,
+          "Duplicate": 3
+        },
+        "avg_response_hours": 148.61973544973543
+      },
       "Sidewalk Repair": {
         "total": 315,
         "status_counts": {
+          "In Progress": 28,
           "Closed": 61,
-          "Duplicate": 33,
           "New": 193,
-          "In Progress": 28
+          "Duplicate": 33
         },
-        "avg_response_hours": 142.75955828779595
-      },
-      "Light": {
-        "total": 711,
-        "status_counts": {
-          "In Progress": 291,
-          "Closed": 343,
-          "New": 59,
-          "Closed Referred": 11,
-          "Duplicate": 7
-        },
-        "avg_response_hours": 54.00048336472063
+        "avg_response_hours": 142.75955828779598
       },
       "Animal Services": {
-        "total": 226,
+        "total": 227,
         "status_counts": {
           "Closed": 222,
-          "New": 4
+          "New": 5
         },
         "avg_response_hours": 10.163862612612611
       },
-      "Street Repair": {
-        "total": 556,
+      "Graffiti": {
+        "total": 2465,
         "status_counts": {
-          "New": 363,
-          "Duplicate": 53,
+          "Closed": 1931,
+          "Closed Referred": 193,
+          "In Progress": 200,
+          "Duplicate": 55,
+          "New": 86
+        },
+        "avg_response_hours": 59.585947635488466
+      },
+      "Traffic Signal": {
+        "total": 150,
+        "status_counts": {
+          "Closed": 114,
+          "In Progress": 32,
+          "Closed Referred": 3,
+          "New": 1
+        },
+        "avg_response_hours": 84.08105650522317
+      },
+      "Light": {
+        "total": 714,
+        "status_counts": {
+          "Closed": 341,
+          "In Progress": 290,
+          "Closed Referred": 11,
+          "New": 65,
+          "Duplicate": 7
+        },
+        "avg_response_hours": 54.23877130681819
+      },
+      "Street Repair": {
+        "total": 557,
+        "status_counts": {
           "Closed": 74,
           "In Progress": 65,
+          "New": 364,
+          "Duplicate": 53,
           "Closed Referred": 1
         },
         "avg_response_hours": 246.67215185185196
       },
+      "Vegetation": {
+        "total": 163,
+        "status_counts": {
+          "Closed": 63,
+          "In Progress": 10,
+          "New": 80,
+          "Closed Referred": 5,
+          "Duplicate": 5
+        },
+        "avg_response_hours": 101.63938316993466
+      },
+      "Shoes on a Utility Wire": {
+        "total": 29,
+        "status_counts": {
+          "Closed Referred": 26,
+          "Closed": 1,
+          "In Progress": 2
+        },
+        "avg_response_hours": 25.461440329218114
+      },
+      "Dumped Items": {
+        "total": 6772,
+        "status_counts": {
+          "Closed": 3715,
+          "In Progress": 1885,
+          "Closed Referred": 99,
+          "Duplicate": 626,
+          "Cancelled": 7,
+          "New": 440
+        },
+        "avg_response_hours": 415.86824238855496
+      },
       "Park Maintenance": {
         "total": 220,
         "status_counts": {
+          "In Progress": 42,
           "Closed": 144,
           "New": 24,
-          "In Progress": 42,
-          "Duplicate": 4,
-          "Closed Referred": 6
+          "Closed Referred": 6,
+          "Duplicate": 4
         },
-        "avg_response_hours": 132.9127037037037
+        "avg_response_hours": 132.91270370370364
+      },
+      "Abandoned Shopping Cart": {
+        "total": 91,
+        "status_counts": {
+          "Closed": 81,
+          "Closed Referred": 7,
+          "New": 3
+        },
+        "avg_response_hours": 63.985924873737375
+      },
+      "Report Food Truck Vending Concerns": {
+        "total": 143,
+        "status_counts": {
+          "New": 52,
+          "Duplicate": 90,
+          "Closed Referred": 1
+        },
+        "avg_response_hours": 3.730277777777778
+      },
+      "Report Illegal Firework": {
+        "total": 21,
+        "status_counts": {
+          "New": 19,
+          "In Progress": 1,
+          "Closed": 1
+        },
+        "avg_response_hours": 26.906944444444445
       },
       "Report Business Licenses/Permit Concerns": {
         "total": 245,
@@ -368,73 +453,6 @@
         },
         "avg_response_hours": 209.91679921622872
       },
-      "Vegetation": {
-        "total": 163,
-        "status_counts": {
-          "New": 80,
-          "In Progress": 10,
-          "Closed": 63,
-          "Closed Referred": 5,
-          "Duplicate": 5
-        },
-        "avg_response_hours": 101.63938316993463
-      },
-      "E-Scooter": {
-        "total": 2959,
-        "status_counts": {
-          "Closed Referred": 2959
-        },
-        "avg_response_hours": null
-      },
-      "Traffic Signal": {
-        "total": 149,
-        "status_counts": {
-          "Closed": 114,
-          "In Progress": 32,
-          "Closed Referred": 3
-        },
-        "avg_response_hours": 84.08105650522319
-      },
-      "Dead Animal Pickup": {
-        "total": 491,
-        "status_counts": {
-          "Closed": 487,
-          "Cancelled": 1,
-          "Closed Referred": 1,
-          "New": 2
-        },
-        "avg_response_hours": 6.183900249943203
-      },
-      "Trash & Debris": {
-        "total": 159,
-        "status_counts": {
-          "Closed": 63,
-          "New": 82,
-          "Duplicate": 2,
-          "Closed Referred": 4,
-          "In Progress": 8
-        },
-        "avg_response_hours": 242.4990630182421
-      },
-      "Report Food Truck Vending Concerns": {
-        "total": 143,
-        "status_counts": {
-          "New": 52,
-          "Duplicate": 90,
-          "Closed Referred": 1
-        },
-        "avg_response_hours": 3.730277777777778
-      },
-      "Marina Repair": {
-        "total": 12,
-        "status_counts": {
-          "Closed": 4,
-          "Cancelled": 1,
-          "New": 5,
-          "In Progress": 2
-        },
-        "avg_response_hours": 535.3860555555555
-      },
       "Restroom Maintenance": {
         "total": 34,
         "status_counts": {
@@ -444,156 +462,202 @@
         },
         "avg_response_hours": 361.1033068783068
       },
+      "Marina Repair": {
+        "total": 12,
+        "status_counts": {
+          "Cancelled": 1,
+          "New": 5,
+          "Closed": 4,
+          "In Progress": 2
+        },
+        "avg_response_hours": 535.3860555555555
+      },
+      "Trash & Debris": {
+        "total": 158,
+        "status_counts": {
+          "Closed": 62,
+          "New": 82,
+          "Closed Referred": 4,
+          "Duplicate": 2,
+          "In Progress": 8
+        },
+        "avg_response_hours": 244.28106060606058
+      },
       "Community Center": {
         "total": 23,
         "status_counts": {
-          "New": 7,
           "Closed": 13,
+          "New": 7,
           "Closed Referred": 3
         },
         "avg_response_hours": 118.16828125
       },
-      "Running Water": {
-        "total": 56,
-        "status_counts": {
-          "New": 28,
-          "Duplicate": 3,
-          "Closed Referred": 8,
-          "Closed": 13,
-          "In Progress": 4
-        },
-        "avg_response_hours": 148.61973544973543
-      },
-      "Abandoned Shopping Cart": {
-        "total": 91,
-        "status_counts": {
-          "Closed": 81,
-          "Closed Referred": 7,
-          "New": 3
-        },
-        "avg_response_hours": 63.985924873737375
-      },
       "Damaged Drinking Fountain": {
         "total": 4,
         "status_counts": {
-          "New": 1,
+          "Closed Referred": 1,
           "Closed": 2,
-          "Closed Referred": 1
+          "New": 1
         },
         "avg_response_hours": 43.095092592592586
-      },
-      "Report Illegal Firework": {
-        "total": 21,
-        "status_counts": {
-          "New": 19,
-          "In Progress": 1,
-          "Closed": 1
-        },
-        "avg_response_hours": 26.906944444444445
-      },
-      "Shoes on a Utility Wire": {
-        "total": 29,
-        "status_counts": {
-          "Closed Referred": 26,
-          "Closed": 1,
-          "In Progress": 2
-        },
-        "avg_response_hours": 25.461440329218107
       }
     }
   },
   "Last 60 Days": {
     "types": {
-      "Graffiti": {
-        "total": 1640,
-        "status_counts": {
-          "Closed": 1244,
-          "Closed Referred": 108,
-          "In Progress": 151,
-          "Duplicate": 51,
-          "New": 86
-        },
-        "avg_response_hours": 60.304813034188115
-      },
-      "Dumped Items": {
-        "total": 4382,
-        "status_counts": {
-          "Closed": 2076,
-          "In Progress": 1338,
-          "Closed Referred": 53,
-          "Duplicate": 478,
-          "New": 437
-        },
-        "avg_response_hours": 274.3441491832363
-      },
       "Tree Maintenance": {
         "total": 682,
         "status_counts": {
-          "In Progress": 104,
+          "New": 317,
           "Duplicate": 93,
-          "Closed": 168,
-          "New": 317
+          "In Progress": 104,
+          "Closed": 168
         },
         "avg_response_hours": 310.89046626984117
       },
-      "Sidewalk Repair": {
-        "total": 210,
+      "Dead Animal Pickup": {
+        "total": 341,
         "status_counts": {
-          "Closed": 15,
-          "Duplicate": 28,
-          "New": 163,
-          "In Progress": 4
+          "Closed": 337,
+          "Closed Referred": 1,
+          "Cancelled": 1,
+          "New": 2
         },
-        "avg_response_hours": 197.94514814814818
+        "avg_response_hours": 6.5293534906588
       },
-      "Light": {
-        "total": 522,
+      "E-Scooter": {
+        "total": 1922,
         "status_counts": {
-          "In Progress": 205,
-          "Closed": 244,
-          "New": 59,
-          "Closed Referred": 7,
-          "Duplicate": 7
+          "Closed Referred": 1922
         },
-        "avg_response_hours": 46.42810092961487
+        "avg_response_hours": null
+      },
+      "Graffiti": {
+        "total": 1641,
+        "status_counts": {
+          "Closed": 1243,
+          "Closed Referred": 108,
+          "In Progress": 153,
+          "Duplicate": 51,
+          "New": 86
+        },
+        "avg_response_hours": 60.34450345423149
+      },
+      "Dumped Items": {
+        "total": 4381,
+        "status_counts": {
+          "In Progress": 1338,
+          "New": 438,
+          "Closed": 2074,
+          "Duplicate": 478,
+          "Closed Referred": 53
+        },
+        "avg_response_hours": 274.4673350572007
       },
       "Animal Services": {
         "total": 157,
         "status_counts": {
-          "Closed": 153,
-          "New": 4
+          "Closed": 152,
+          "New": 5
         },
-        "avg_response_hours": 9.89246187363834
+        "avg_response_hours": 9.875612207602332
+      },
+      "Shoes on a Utility Wire": {
+        "total": 23,
+        "status_counts": {
+          "Closed Referred": 22,
+          "Closed": 1
+        },
+        "avg_response_hours": 26.65671497584541
+      },
+      "Light": {
+        "total": 526,
+        "status_counts": {
+          "Closed": 243,
+          "In Progress": 204,
+          "Closed Referred": 7,
+          "New": 65,
+          "Duplicate": 7
+        },
+        "avg_response_hours": 46.564366666666636
+      },
+      "Restroom Maintenance": {
+        "total": 22,
+        "status_counts": {
+          "Closed": 14,
+          "New": 6,
+          "In Progress": 2
+        },
+        "avg_response_hours": 136.8581349206349
       },
       "Street Repair": {
-        "total": 426,
+        "total": 427,
         "status_counts": {
-          "New": 325,
-          "Duplicate": 51,
+          "New": 326,
+          "Closed": 12,
           "In Progress": 38,
-          "Closed": 12
+          "Duplicate": 51
         },
         "avg_response_hours": 83.00138888888888
+      },
+      "Report Food Truck Vending Concerns": {
+        "total": 102,
+        "status_counts": {
+          "Duplicate": 60,
+          "New": 41,
+          "Closed Referred": 1
+        },
+        "avg_response_hours": 3.730277777777778
+      },
+      "Report Illegal Firework": {
+        "total": 14,
+        "status_counts": {
+          "New": 12,
+          "In Progress": 1,
+          "Closed": 1
+        },
+        "avg_response_hours": 26.906944444444445
       },
       "Park Maintenance": {
         "total": 157,
         "status_counts": {
-          "Closed": 87,
           "New": 24,
+          "Closed Referred": 5,
+          "Closed": 87,
           "In Progress": 37,
-          "Duplicate": 4,
-          "Closed Referred": 5
+          "Duplicate": 4
         },
         "avg_response_hours": 135.6273128019324
       },
-      "Report Business Licenses/Permit Concerns": {
-        "total": 156,
+      "Sidewalk Repair": {
+        "total": 210,
         "status_counts": {
-          "Closed": 152,
-          "New": 3,
-          "Duplicate": 1
+          "New": 163,
+          "Duplicate": 28,
+          "Closed": 15,
+          "In Progress": 4
         },
-        "avg_response_hours": 165.34278874268998
+        "avg_response_hours": 197.94514814814818
+      },
+      "Running Water": {
+        "total": 30,
+        "status_counts": {
+          "New": 24,
+          "Duplicate": 2,
+          "In Progress": 3,
+          "Closed": 1
+        },
+        "avg_response_hours": 392.2441666666667
+      },
+      "Traffic Signal": {
+        "total": 97,
+        "status_counts": {
+          "In Progress": 27,
+          "Closed": 66,
+          "Closed Referred": 3,
+          "New": 1
+        },
+        "avg_response_hours": 81.0951006441224
       },
       "Vegetation": {
         "total": 92,
@@ -606,80 +670,6 @@
         },
         "avg_response_hours": 221.22577777777778
       },
-      "E-Scooter": {
-        "total": 1924,
-        "status_counts": {
-          "Closed Referred": 1924
-        },
-        "avg_response_hours": null
-      },
-      "Traffic Signal": {
-        "total": 96,
-        "status_counts": {
-          "Closed": 66,
-          "In Progress": 27,
-          "Closed Referred": 3
-        },
-        "avg_response_hours": 81.09510064412237
-      },
-      "Dead Animal Pickup": {
-        "total": 342,
-        "status_counts": {
-          "Closed": 338,
-          "Cancelled": 1,
-          "Closed Referred": 1,
-          "New": 2
-        },
-        "avg_response_hours": 6.550986928104574
-      },
-      "Trash & Debris": {
-        "total": 115,
-        "status_counts": {
-          "Closed": 32,
-          "New": 70,
-          "Duplicate": 2,
-          "Closed Referred": 3,
-          "In Progress": 8
-        },
-        "avg_response_hours": 203.87207936507937
-      },
-      "Report Food Truck Vending Concerns": {
-        "total": 102,
-        "status_counts": {
-          "New": 41,
-          "Duplicate": 60,
-          "Closed Referred": 1
-        },
-        "avg_response_hours": 3.730277777777778
-      },
-      "Restroom Maintenance": {
-        "total": 22,
-        "status_counts": {
-          "Closed": 14,
-          "New": 6,
-          "In Progress": 2
-        },
-        "avg_response_hours": 136.8581349206349
-      },
-      "Community Center": {
-        "total": 15,
-        "status_counts": {
-          "New": 4,
-          "Closed": 9,
-          "Closed Referred": 2
-        },
-        "avg_response_hours": 73.2364898989899
-      },
-      "Running Water": {
-        "total": 30,
-        "status_counts": {
-          "New": 24,
-          "Duplicate": 2,
-          "In Progress": 3,
-          "Closed": 1
-        },
-        "avg_response_hours": 392.2441666666667
-      },
       "Abandoned Shopping Cart": {
         "total": 56,
         "status_counts": {
@@ -689,31 +679,25 @@
         },
         "avg_response_hours": 83.06737945492661
       },
-      "Damaged Drinking Fountain": {
-        "total": 4,
+      "Trash & Debris": {
+        "total": 115,
         "status_counts": {
-          "New": 1,
-          "Closed": 2,
-          "Closed Referred": 1
+          "Closed Referred": 3,
+          "Closed": 32,
+          "New": 70,
+          "Duplicate": 2,
+          "In Progress": 8
         },
-        "avg_response_hours": 43.095092592592586
+        "avg_response_hours": 203.87207936507934
       },
-      "Report Illegal Firework": {
-        "total": 14,
+      "Community Center": {
+        "total": 15,
         "status_counts": {
-          "New": 12,
-          "In Progress": 1,
-          "Closed": 1
+          "Closed": 9,
+          "New": 4,
+          "Closed Referred": 2
         },
-        "avg_response_hours": 26.906944444444445
-      },
-      "Shoes on a Utility Wire": {
-        "total": 23,
-        "status_counts": {
-          "Closed Referred": 22,
-          "Closed": 1
-        },
-        "avg_response_hours": 26.65671497584541
+        "avg_response_hours": 73.2364898989899
       },
       "Marina Repair": {
         "total": 5,
@@ -722,52 +706,38 @@
           "In Progress": 1
         },
         "avg_response_hours": null
+      },
+      "Report Business Licenses/Permit Concerns": {
+        "total": 155,
+        "status_counts": {
+          "Closed": 151,
+          "New": 3,
+          "Duplicate": 1
+        },
+        "avg_response_hours": 164.44202170713746
+      },
+      "Damaged Drinking Fountain": {
+        "total": 4,
+        "status_counts": {
+          "Closed Referred": 1,
+          "Closed": 2,
+          "New": 1
+        },
+        "avg_response_hours": 43.095092592592586
       }
     }
   },
   "Last 30 Days": {
     "types": {
-      "Graffiti": {
-        "total": 805,
-        "status_counts": {
-          "Closed": 572,
-          "Closed Referred": 37,
-          "In Progress": 101,
-          "New": 61,
-          "Duplicate": 34
-        },
-        "avg_response_hours": 36.17900884875017
-      },
-      "Park Maintenance": {
-        "total": 64,
-        "status_counts": {
-          "Closed": 33,
-          "New": 11,
-          "Duplicate": 3,
-          "Closed Referred": 2,
-          "In Progress": 15
-        },
-        "avg_response_hours": 109.66615079365077
-      },
       "Tree Maintenance": {
-        "total": 333,
+        "total": 332,
         "status_counts": {
-          "New": 171,
+          "New": 170,
           "Duplicate": 44,
-          "Closed": 66,
-          "In Progress": 52
+          "In Progress": 52,
+          "Closed": 66
         },
         "avg_response_hours": 128.50740740740738
-      },
-      "Street Repair": {
-        "total": 273,
-        "status_counts": {
-          "Duplicate": 38,
-          "New": 208,
-          "Closed": 7,
-          "In Progress": 20
-        },
-        "avg_response_hours": 42.926309523809515
       },
       "Dead Animal Pickup": {
         "total": 150,
@@ -776,7 +746,7 @@
           "Cancelled": 1,
           "New": 2
         },
-        "avg_response_hours": 5.065223348348345
+        "avg_response_hours": 5.065223348348344
       },
       "E-Scooter": {
         "total": 756,
@@ -785,45 +755,62 @@
         },
         "avg_response_hours": null
       },
-      "Dumped Items": {
-        "total": 2004,
+      "Traffic Signal": {
+        "total": 58,
         "status_counts": {
-          "New": 406,
-          "Closed": 647,
-          "Duplicate": 255,
-          "In Progress": 676,
-          "Closed Referred": 20
+          "In Progress": 21,
+          "Closed": 35,
+          "Closed Referred": 1,
+          "New": 1
         },
-        "avg_response_hours": 159.91987964351142
+        "avg_response_hours": 22.652592592592594
+      },
+      "Park Maintenance": {
+        "total": 64,
+        "status_counts": {
+          "Closed": 33,
+          "In Progress": 15,
+          "New": 11,
+          "Closed Referred": 2,
+          "Duplicate": 3
+        },
+        "avg_response_hours": 109.66615079365077
+      },
+      "Shoes on a Utility Wire": {
+        "total": 13,
+        "status_counts": {
+          "Closed Referred": 13
+        },
+        "avg_response_hours": 30.836730769230773
       },
       "Light": {
-        "total": 306,
+        "total": 310,
         "status_counts": {
-          "In Progress": 95,
+          "In Progress": 93,
           "Closed": 148,
-          "New": 53,
+          "New": 59,
           "Closed Referred": 5,
           "Duplicate": 5
         },
-        "avg_response_hours": 41.087345679012344
+        "avg_response_hours": 41.08734567901235
       },
-      "Sidewalk Repair": {
-        "total": 95,
+      "Street Repair": {
+        "total": 274,
         "status_counts": {
-          "Duplicate": 15,
-          "New": 76,
-          "Closed": 3,
-          "In Progress": 1
+          "New": 209,
+          "In Progress": 20,
+          "Duplicate": 38,
+          "Closed": 7
         },
-        "avg_response_hours": 129.65407407407406
+        "avg_response_hours": 42.92630952380953
       },
-      "Animal Services": {
-        "total": 80,
+      "Damaged Drinking Fountain": {
+        "total": 3,
         "status_counts": {
-          "Closed": 77,
-          "New": 3
+          "Closed": 2,
+          "New": 1
         },
-        "avg_response_hours": 11.660321067821066
+        "avg_response_hours": 57.63027777777778
       },
       "Vegetation": {
         "total": 38,
@@ -834,42 +821,82 @@
         },
         "avg_response_hours": 40.63
       },
-      "Traffic Signal": {
-        "total": 57,
+      "Dumped Items": {
+        "total": 2001,
         "status_counts": {
-          "In Progress": 21,
-          "Closed": 35,
-          "Closed Referred": 1
+          "In Progress": 675,
+          "New": 407,
+          "Closed": 645,
+          "Duplicate": 254,
+          "Closed Referred": 20
         },
-        "avg_response_hours": 22.652592592592594
+        "avg_response_hours": 159.24803174603156
       },
-      "Trash & Debris": {
-        "total": 57,
+      "Graffiti": {
+        "total": 804,
         "status_counts": {
-          "Duplicate": 1,
-          "New": 39,
-          "Closed": 9,
-          "In Progress": 7,
-          "Closed Referred": 1
+          "New": 61,
+          "Closed": 571,
+          "Closed Referred": 36,
+          "In Progress": 102,
+          "Duplicate": 34
         },
-        "avg_response_hours": 58.42508333333334
+        "avg_response_hours": 35.90345368844955
+      },
+      "Sidewalk Repair": {
+        "total": 95,
+        "status_counts": {
+          "Duplicate": 15,
+          "New": 76,
+          "In Progress": 1,
+          "Closed": 3
+        },
+        "avg_response_hours": 129.65407407407406
+      },
+      "Animal Services": {
+        "total": 81,
+        "status_counts": {
+          "Closed": 77,
+          "New": 4
+        },
+        "avg_response_hours": 11.660321067821066
       },
       "Report Food Truck Vending Concerns": {
         "total": 26,
         "status_counts": {
-          "New": 11,
           "Duplicate": 14,
+          "New": 11,
           "Closed Referred": 1
         },
         "avg_response_hours": 3.730277777777778
       },
-      "Community Center": {
+      "Abandoned Shopping Cart": {
+        "total": 26,
+        "status_counts": {
+          "Closed": 22,
+          "New": 3,
+          "Closed Referred": 1
+        },
+        "avg_response_hours": 75.85283816425121
+      },
+      "Report Illegal Firework": {
         "total": 8,
         "status_counts": {
-          "Closed": 5,
-          "New": 3
+          "New": 7,
+          "Closed": 1
         },
-        "avg_response_hours": 128.6267222222222
+        "avg_response_hours": 26.906944444444445
+      },
+      "Trash & Debris": {
+        "total": 57,
+        "status_counts": {
+          "Closed": 9,
+          "New": 39,
+          "Duplicate": 1,
+          "In Progress": 7,
+          "Closed Referred": 1
+        },
+        "avg_response_hours": 58.42508333333334
       },
       "Report Business Licenses/Permit Concerns": {
         "total": 33,
@@ -878,16 +905,7 @@
           "New": 3,
           "Duplicate": 1
         },
-        "avg_response_hours": 57.22514367816093
-      },
-      "Abandoned Shopping Cart": {
-        "total": 27,
-        "status_counts": {
-          "Closed": 23,
-          "New": 3,
-          "Closed Referred": 1
-        },
-        "avg_response_hours": 76.34020833333334
+        "avg_response_hours": 57.225143678160926
       },
       "Running Water": {
         "total": 23,
@@ -907,29 +925,13 @@
         },
         "avg_response_hours": 6.237881944444445
       },
-      "Damaged Drinking Fountain": {
-        "total": 3,
+      "Community Center": {
+        "total": 8,
         "status_counts": {
-          "New": 1,
-          "Closed": 2
+          "Closed": 5,
+          "New": 3
         },
-        "avg_response_hours": 57.63027777777778
-      },
-      "Report Illegal Firework": {
-        "total": 9,
-        "status_counts": {
-          "New": 7,
-          "In Progress": 1,
-          "Closed": 1
-        },
-        "avg_response_hours": 26.906944444444445
-      },
-      "Shoes on a Utility Wire": {
-        "total": 13,
-        "status_counts": {
-          "Closed Referred": 13
-        },
-        "avg_response_hours": 30.83673076923077
+        "avg_response_hours": 128.6267222222222
       },
       "Marina Repair": {
         "total": 3,
@@ -943,9 +945,9 @@
   "Last 7 Days": {
     "types": {
       "Graffiti": {
-        "total": 189,
+        "total": 190,
         "status_counts": {
-          "In Progress": 61,
+          "In Progress": 62,
           "Closed": 96,
           "New": 21,
           "Duplicate": 10,
@@ -963,32 +965,14 @@
         "avg_response_hours": null
       },
       "Dumped Items": {
-        "total": 484,
+        "total": 480,
         "status_counts": {
-          "New": 390,
+          "New": 391,
           "Duplicate": 60,
-          "In Progress": 20,
-          "Closed": 14
+          "In Progress": 18,
+          "Closed": 11
         },
-        "avg_response_hours": 61.446031746031736
-      },
-      "Tree Maintenance": {
-        "total": 66,
-        "status_counts": {
-          "Closed": 10,
-          "New": 39,
-          "In Progress": 8,
-          "Duplicate": 9
-        },
-        "avg_response_hours": 48.61233333333333
-      },
-      "Sidewalk Repair": {
-        "total": 19,
-        "status_counts": {
-          "Duplicate": 6,
-          "New": 13
-        },
-        "avg_response_hours": null
+        "avg_response_hours": 54.88462121212121
       },
       "E-Scooter": {
         "total": 60,
@@ -997,53 +981,12 @@
         },
         "avg_response_hours": null
       },
-      "Dead Animal Pickup": {
-        "total": 42,
-        "status_counts": {
-          "Closed": 40,
-          "New": 2
-        },
-        "avg_response_hours": 4.529270833333333
-      },
-      "Animal Services": {
-        "total": 24,
-        "status_counts": {
-          "Closed": 21,
-          "New": 3
-        },
-        "avg_response_hours": 9.812566137566137
-      },
-      "Running Water": {
-        "total": 10,
-        "status_counts": {
-          "New": 9,
-          "In Progress": 1
-        },
-        "avg_response_hours": null
-      },
-      "Light": {
-        "total": 95,
-        "status_counts": {
-          "Closed": 30,
-          "In Progress": 16,
-          "New": 44,
-          "Duplicate": 5
-        },
-        "avg_response_hours": 34.51772222222222
-      },
-      "Vegetation": {
-        "total": 12,
-        "status_counts": {
-          "New": 11,
-          "Closed Referred": 1
-        },
-        "avg_response_hours": 40.63
-      },
       "Traffic Signal": {
         "total": 17,
         "status_counts": {
           "Closed": 12,
-          "In Progress": 5
+          "In Progress": 4,
+          "New": 1
         },
         "avg_response_hours": 10.560439814814815
       },
@@ -1058,12 +1001,72 @@
         },
         "avg_response_hours": 49.96472222222223
       },
+      "Sidewalk Repair": {
+        "total": 19,
+        "status_counts": {
+          "Duplicate": 6,
+          "New": 13
+        },
+        "avg_response_hours": null
+      },
+      "Light": {
+        "total": 91,
+        "status_counts": {
+          "In Progress": 9,
+          "Closed": 27,
+          "New": 50,
+          "Duplicate": 5
+        },
+        "avg_response_hours": 34.73741769547324
+      },
       "Trash & Debris": {
         "total": 14,
         "status_counts": {
           "New": 14
         },
         "avg_response_hours": null
+      },
+      "Dead Animal Pickup": {
+        "total": 42,
+        "status_counts": {
+          "Closed": 40,
+          "New": 2
+        },
+        "avg_response_hours": 4.529270833333333
+      },
+      "Animal Services": {
+        "total": 24,
+        "status_counts": {
+          "Closed": 20,
+          "New": 4
+        },
+        "avg_response_hours": 8.357249999999999
+      },
+      "Tree Maintenance": {
+        "total": 65,
+        "status_counts": {
+          "New": 39,
+          "In Progress": 8,
+          "Duplicate": 9,
+          "Closed": 9
+        },
+        "avg_response_hours": 49.89703703703704
+      },
+      "Running Water": {
+        "total": 10,
+        "status_counts": {
+          "New": 9,
+          "In Progress": 1
+        },
+        "avg_response_hours": null
+      },
+      "Vegetation": {
+        "total": 12,
+        "status_counts": {
+          "New": 11,
+          "Closed Referred": 1
+        },
+        "avg_response_hours": 40.63
       },
       "Abandoned Shopping Cart": {
         "total": 3,
@@ -1079,14 +1082,6 @@
           "Closed Referred": 2
         },
         "avg_response_hours": 11.292499999999999
-      },
-      "Community Center": {
-        "total": 2,
-        "status_counts": {
-          "New": 1,
-          "Closed": 1
-        },
-        "avg_response_hours": 46.21611111111111
       },
       "Report Business Licenses/Permit Concerns": {
         "total": 7,
@@ -1104,11 +1099,19 @@
         },
         "avg_response_hours": null
       },
-      "Report Food Truck Vending Concerns": {
+      "Community Center": {
         "total": 2,
         "status_counts": {
           "New": 1,
-          "Duplicate": 1
+          "Closed": 1
+        },
+        "avg_response_hours": 46.21611111111111
+      },
+      "Report Food Truck Vending Concerns": {
+        "total": 2,
+        "status_counts": {
+          "Duplicate": 1,
+          "New": 1
         },
         "avg_response_hours": null
       },
@@ -1123,40 +1126,6 @@
   },
   "Last 1 Days": {
     "types": {
-      "Dumped Items": {
-        "total": 98,
-        "status_counts": {
-          "New": 84,
-          "Duplicate": 13,
-          "In Progress": 1
-        },
-        "avg_response_hours": null
-      },
-      "Graffiti": {
-        "total": 41,
-        "status_counts": {
-          "Duplicate": 2,
-          "Closed": 8,
-          "In Progress": 27,
-          "New": 4
-        },
-        "avg_response_hours": 4.8740625
-      },
-      "Vegetation": {
-        "total": 4,
-        "status_counts": {
-          "New": 4
-        },
-        "avg_response_hours": null
-      },
-      "Light": {
-        "total": 21,
-        "status_counts": {
-          "New": 20,
-          "Duplicate": 1
-        },
-        "avg_response_hours": null
-      },
       "Running Water": {
         "total": 5,
         "status_counts": {
@@ -1178,10 +1147,33 @@
         },
         "avg_response_hours": null
       },
+      "Dumped Items": {
+        "total": 91,
+        "status_counts": {
+          "New": 78,
+          "Duplicate": 12,
+          "In Progress": 1
+        },
+        "avg_response_hours": null
+      },
       "Abandoned Shopping Cart": {
         "total": 1,
         "status_counts": {
           "New": 1
+        },
+        "avg_response_hours": null
+      },
+      "Vegetation": {
+        "total": 4,
+        "status_counts": {
+          "New": 4
+        },
+        "avg_response_hours": null
+      },
+      "Light": {
+        "total": 16,
+        "status_counts": {
+          "New": 16
         },
         "avg_response_hours": null
       },
@@ -1193,6 +1185,16 @@
         },
         "avg_response_hours": 1.500324074074074
       },
+      "Graffiti": {
+        "total": 41,
+        "status_counts": {
+          "Closed": 6,
+          "In Progress": 29,
+          "New": 4,
+          "Duplicate": 2
+        },
+        "avg_response_hours": 3.1950000000000003
+      },
       "Restroom Maintenance": {
         "total": 1,
         "status_counts": {
@@ -1203,10 +1205,10 @@
       "Animal Services": {
         "total": 5,
         "status_counts": {
-          "New": 3,
-          "Closed": 2
+          "New": 4,
+          "Closed": 1
         },
-        "avg_response_hours": 7.296666666666667
+        "avg_response_hours": 0.6063888888888889
       },
       "Tree Maintenance": {
         "total": 8,
@@ -1217,9 +1219,9 @@
         "avg_response_hours": null
       },
       "Street Repair": {
-        "total": 7,
+        "total": 8,
         "status_counts": {
-          "New": 7
+          "New": 8
         },
         "avg_response_hours": null
       },
@@ -1247,8 +1249,9 @@
         "avg_response_hours": null
       },
       "Traffic Signal": {
-        "total": 1,
+        "total": 2,
         "status_counts": {
+          "New": 1,
           "In Progress": 1
         },
         "avg_response_hours": null
@@ -1257,42 +1260,6 @@
   },
   "Last 4 Hours": {
     "types": {
-      "Dumped Items": {
-        "total": 23,
-        "status_counts": {
-          "New": 19,
-          "Duplicate": 4
-        },
-        "avg_response_hours": null
-      },
-      "Graffiti": {
-        "total": 4,
-        "status_counts": {
-          "In Progress": 4
-        },
-        "avg_response_hours": null
-      },
-      "Running Water": {
-        "total": 1,
-        "status_counts": {
-          "New": 1
-        },
-        "avg_response_hours": null
-      },
-      "Park Maintenance": {
-        "total": 1,
-        "status_counts": {
-          "New": 1
-        },
-        "avg_response_hours": null
-      },
-      "Tree Maintenance": {
-        "total": 2,
-        "status_counts": {
-          "New": 2
-        },
-        "avg_response_hours": null
-      },
       "Light": {
         "total": 2,
         "status_counts": {
@@ -1300,24 +1267,17 @@
         },
         "avg_response_hours": null
       },
-      "Animal Services": {
-        "total": 2,
-        "status_counts": {
-          "New": 2
-        },
-        "avg_response_hours": null
-      },
-      "E-Scooter": {
-        "total": 2,
-        "status_counts": {
-          "Closed Referred": 2
-        },
-        "avg_response_hours": null
-      },
-      "Trash & Debris": {
+      "Dumped Items": {
         "total": 1,
         "status_counts": {
           "New": 1
+        },
+        "avg_response_hours": null
+      },
+      "Graffiti": {
+        "total": 2,
+        "status_counts": {
+          "In Progress": 2
         },
         "avg_response_hours": null
       },
@@ -1327,13 +1287,20 @@
           "New": 1
         },
         "avg_response_hours": null
+      },
+      "Animal Services": {
+        "total": 1,
+        "status_counts": {
+          "New": 1
+        },
+        "avg_response_hours": null
       }
     }
   },
   "source_update_times": {
-    "data_processed_at": "2026-12-15T03:00:29Z",
-    "metadata_processed_at": "2026-12-15T03:00:30Z",
-    "modified_at": "2026-12-15T03:00:29Z"
+    "data_processed_at": "2026-12-15T07:00:25Z",
+    "metadata_processed_at": "2026-12-15T07:00:25Z",
+    "modified_at": "2026-12-15T07:00:25Z"
   },
-  "downloaded_at": "2026-12-15T03:28:00Z"
+  "downloaded_at": "2026-12-15T08:35:00Z"
 }

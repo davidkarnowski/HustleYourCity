@@ -513,10 +513,10 @@
         "avg_response_hours": 58.157941881613795
       },
       "Dumped Items": {
-        "total": 4355,
+        "total": 4354,
         "status_counts": {
           "Closed": 2031,
-          "In Progress": 1384,
+          "In Progress": 1383,
           "Closed Referred": 51,
           "Duplicate": 485,
           "New": 404
@@ -724,15 +724,15 @@
   "Last 30 Days": {
     "types": {
       "Graffiti": {
-        "total": 816,
+        "total": 812,
         "status_counts": {
-          "Closed": 578,
+          "Closed": 574,
           "Closed Referred": 35,
           "In Progress": 105,
           "Duplicate": 33,
           "New": 65
         },
-        "avg_response_hours": 35.706715606307704
+        "avg_response_hours": 35.79307106367445
       },
       "Tree Maintenance": {
         "total": 330,
@@ -782,21 +782,21 @@
         "avg_response_hours": 159.9709460128775
       },
       "Sidewalk Repair": {
-        "total": 96,
+        "total": 95,
         "status_counts": {
           "Duplicate": 15,
-          "New": 77,
+          "New": 76,
           "Closed": 3,
           "In Progress": 1
         },
         "avg_response_hours": 129.65407407407406
       },
       "Light": {
-        "total": 320,
+        "total": 319,
         "status_counts": {
           "Closed": 177,
           "In Progress": 93,
-          "New": 43,
+          "New": 42,
           "Closed Referred": 5,
           "Duplicate": 2
         },
@@ -981,14 +981,14 @@
         "avg_response_hours": 5.334842342342341
       },
       "Graffiti": {
-        "total": 187,
+        "total": 185,
         "status_counts": {
-          "Closed": 95,
+          "Closed": 93,
           "New": 26,
           "In Progress": 58,
           "Duplicate": 8
         },
-        "avg_response_hours": 24.86776023391813
+        "avg_response_hours": 25.245430107526886
       },
       "Tree Maintenance": {
         "total": 48,
@@ -1017,14 +1017,14 @@
         "avg_response_hours": 40.63
       },
       "Light": {
-        "total": 92,
+        "total": 91,
         "status_counts": {
-          "Closed": 47,
+          "Closed": 46,
           "New": 34,
           "In Progress": 9,
           "Duplicate": 2
         },
-        "avg_response_hours": 53.96342789598109
+        "avg_response_hours": 54.76639492753624
       },
       "Traffic Signal": {
         "total": 9,
@@ -1125,23 +1125,14 @@
         "avg_response_hours": null
       },
       "Graffiti": {
-        "total": 38,
+        "total": 35,
         "status_counts": {
-          "New": 8,
-          "Closed": 8,
+          "Closed": 7,
+          "New": 6,
           "In Progress": 21,
           "Duplicate": 1
         },
-        "avg_response_hours": 2.7654861111111115
-      },
-      "Light": {
-        "total": 16,
-        "status_counts": {
-          "Closed": 2,
-          "New": 13,
-          "Duplicate": 1
-        },
-        "avg_response_hours": 4.931805555555555
+        "avg_response_hours": 2.006031746031746
       },
       "Running Water": {
         "total": 1,
@@ -1150,20 +1141,21 @@
         },
         "avg_response_hours": null
       },
+      "Light": {
+        "total": 15,
+        "status_counts": {
+          "New": 13,
+          "Duplicate": 1,
+          "Closed": 1
+        },
+        "avg_response_hours": 1.8372222222222223
+      },
       "Trash & Debris": {
         "total": 4,
         "status_counts": {
           "New": 4
         },
         "avg_response_hours": null
-      },
-      "Animal Services": {
-        "total": 2,
-        "status_counts": {
-          "Closed": 1,
-          "New": 1
-        },
-        "avg_response_hours": 9.641111111111112
       },
       "E-Scooter": {
         "total": 10,
@@ -1187,6 +1179,13 @@
           "Closed": 3
         },
         "avg_response_hours": 2.7129629629629632
+      },
+      "Animal Services": {
+        "total": 1,
+        "status_counts": {
+          "New": 1
+        },
+        "avg_response_hours": null
       },
       "Street Repair": {
         "total": 11,
@@ -1230,24 +1229,17 @@
   "Last 4 Hours": {
     "types": {
       "Dumped Items": {
-        "total": 4,
-        "status_counts": {
-          "Duplicate": 3,
-          "New": 1
-        },
-        "avg_response_hours": null
-      },
-      "Trash & Debris": {
         "total": 2,
         "status_counts": {
-          "New": 2
+          "New": 1,
+          "Duplicate": 1
         },
         "avg_response_hours": null
       },
       "Light": {
-        "total": 2,
+        "total": 1,
         "status_counts": {
-          "New": 2
+          "New": 1
         },
         "avg_response_hours": null
       },
@@ -1280,5 +1272,5 @@
     "metadata_processed_at": "2026-12-16T07:00:28Z",
     "modified_at": "2026-12-16T07:00:28Z"
   },
-  "downloaded_at": "2026-12-16T07:21:00Z"
+  "downloaded_at": "2026-12-16T08:55:00Z"
 }
